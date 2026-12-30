@@ -33,6 +33,8 @@ jobs:
           find gh-pages -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
           cp source/index.html gh-pages/
           cp source/privacy.html gh-pages/
+          mkdir -p gh-pages/wreckling
+          cp source/wreckling/privacy.html gh-pages/wreckling/
           cp source/delete-account.html gh-pages/
           cp source/community-guidelines.html gh-pages/
           cp source/.nojekyll gh-pages/
